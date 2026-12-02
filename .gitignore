@@ -11,6 +11,7 @@ mxbackup/
 *.d
 *.crf
 *.dep
+*.tra
 *.lnp
 *.htm
 *.map
